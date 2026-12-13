@@ -14,9 +14,10 @@
 [Mm]emoryCaptures/
 [Rr]ecordings/
 [Mm]ono[Cc]rash*
-*.csproj
+# Unity 会在工程根目录生成 csproj/sln，只忽略根目录那一批；src/ 下手写的必须入库
+/*.csproj
+/*.sln
 *.unityproj
-*.sln
 *.suo
 *.tmp
 *.user
