@@ -1,0 +1,54 @@
+name: 功能建议
+description: 想要新机制、新塔、新敌人、新工具
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提之前先看一眼 [`docs/roadmap.md`](../blob/main/docs/roadmap.md) 与 [`docs/design/系统设计.md`](../blob/main/docs/design/系统设计.md) §6「明确不做」。
+        在「不做」清单里的需求，需要先说服我们改清单。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么问题
+      description: 描述场景，而不是方案
+      placeholder: 例如：后期金币很多但没地方花，缺少「消耗金币换强度」的途径
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你建议怎么做
+    validations:
+      required: true
+
+  - type: dropdown
+    id: layer
+    attributes:
+      label: 属于哪一层
+      options:
+        - 内容层（只改 data/*.json 就能实现）
+        - 逻辑层（要改 Core 与测试）
+        - 表现层（Unity）
+        - 工具/CI
+        - 文档
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternative
+    attributes:
+      label: 你考虑过的替代方案
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: 参与意愿
+      options:
+        - label: 我愿意自己提 PR 实现（可以在 Issue 里先讨论设计）
+          required: false

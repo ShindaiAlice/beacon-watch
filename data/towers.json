@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "towers": [
+    {
+      "id": "tower_arrow",
+      "name": { "zh": "箭塔", "en": "Arrow Tower" },
+      "category": "ranged",
+      "description": "单体高频，最便宜的起手塔。",
+      "build": { "cost": 60, "buildTime": 1.5, "footprint": [1, 1] },
+      "attack": { "type": "single" },
+      "targets": ["ground"],
+      "levels": [
+        { "level": 1, "damage": 10, "range": 3.0, "interval": 0.833, "sight": 2, "upgradeCost": 45, "upgradeTime": 0.8 },
+        { "level": 2, "damage": 17, "range": 3.5, "interval": 0.714, "sight": 2, "upgradeCost": 90, "upgradeTime": 1.0 },
+        { "level": 3, "damage": 26, "range": 4.0, "interval": 0.588, "sight": 3, "upgradeCost": null, "upgradeTime": null }
+      ]
+    },
+    {
+      "id": "tower_gun",
+      "name": { "zh": "火器塔", "en": "Gun Tower" },
+      "category": "splash",
+      "description": "范围伤害，射速慢，适合清理成群的普通倭寇。",
+      "build": { "cost": 100, "buildTime": 2.0, "footprint": [1, 1] },
+      "attack": { "type": "splash", "splashRadius": 0.9 },
+      "targets": ["ground"],
+      "levels": [
+        { "level": 1, "damage": 14, "range": 2.2, "interval": 1.6, "sight": 2, "upgradeCost": 80, "upgradeTime": 1.0 },
+        { "level": 2, "damage": 22, "range": 2.4, "interval": 1.5, "sight": 2, "upgradeCost": 150, "upgradeTime": 1.2 },
+        { "level": 3, "damage": 34, "range": 2.6, "interval": 1.4, "sight": 3, "upgradeCost": null, "upgradeTime": null }
+      ]
+    },
+    {
+      "id": "tower_catapult",
+      "name": { "zh": "投石塔", "en": "Catapult" },
+      "category": "siege",
+      "description": "超远高伤，抛射有飞行时间，对快速目标会打空。",
+      "build": { "cost": 120, "buildTime": 2.5, "footprint": [1, 1] },
+      "attack": { "type": "projectile", "projectileSpeed": 6.0 },
+      "targets": ["ground"],
+      "levels": [
+        { "level": 1, "damage": 40, "range": 5.0, "interval": 2.4, "sight": 4, "upgradeCost": 110, "upgradeTime": 1.2 },
+        { "level": 2, "damage": 62, "range": 5.5, "interval": 2.2, "sight": 4, "upgradeCost": 200, "upgradeTime": 1.5 },
+        { "level": 3, "damage": 95, "range": 6.0, "interval": 2.0, "sight": 5, "upgradeCost": null, "upgradeTime": null }
+      ]
+    }
+  ]
+}

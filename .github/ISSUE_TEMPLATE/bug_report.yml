@@ -1,0 +1,69 @@
+name: Bug 报告
+description: 数值不平衡、行为异常、内容数据有问题
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。**先说清是哪一类问题**，能省掉一轮来回：
+        - 数值/关卡 → 附上你改的 JSON 片段
+        - 逻辑/模拟 → 附上 `dotnet run --project src/tests` 的输出
+        - 素材 → 附上文件名与截图
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 问题属于
+      options:
+        - 数据/平衡（data/*.json）
+        - 逻辑内核（src/BeaconWatch.Core）
+        - 素材与命名（Assets/）
+        - 文档
+        - CI / 工具
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 实际发生了什么
+      placeholder: 例如：wave_03 的重甲在两只箭塔覆盖下 0 伤害，一直走到城门
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期望的行为
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现方式
+      description: 命令、关卡、塔的位置与等级
+      placeholder: |
+        dotnet run --project src/tests -- --demo
+        或：地图 demo_16x10，在 (5,3) 建 tower_arrow Lv1，跑 60 秒
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / 截图
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我跑过 `python tools/check_content.py` 且通过
+          required: false
+        - label: 我跑过 `dotnet run --project src/tests`
+          required: false

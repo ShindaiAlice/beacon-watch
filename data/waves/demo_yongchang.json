@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "demo_yongchang",
+  "map": "demo_16x10",
+  "name": { "zh": "五波试守", "en": "Five Waves" },
+  "waves": [
+    {
+      "id": "wave_01",
+      "at": 12,
+      "groups": [
+        { "enemy": "samurai_normal", "count": 6, "interval": 1.4, "path": "main" }
+      ],
+      "reward": { "gold": 30 }
+    },
+    {
+      "id": "wave_02",
+      "at": 45,
+      "groups": [
+        { "enemy": "samurai_normal", "count": 6, "interval": 1.2, "path": "main" },
+        { "enemy": "samurai_vanguard", "count": 2, "interval": 2.0, "path": "main", "delay": 4 }
+      ],
+      "reward": { "gold": 40 }
+    },
+    {
+      "id": "wave_03",
+      "at": 90,
+      "groups": [
+        { "enemy": "samurai_armor", "count": 2, "interval": 3.0, "path": "main" },
+        { "enemy": "samurai_normal", "count": 6, "interval": 1.2, "path": "main", "delay": 3 }
+      ],
+      "reward": { "gold": 45 }
+    },
+    {
+      "id": "wave_04",
+      "at": 135,
+      "groups": [
+        { "enemy": "samurai_stealth", "count": 3, "interval": 2.5, "path": "main" },
+        { "enemy": "samurai_vanguard", "count": 4, "interval": 1.0, "path": "main", "delay": 5 }
+      ],
+      "reward": { "gold": 50 }
+    },
+    {
+      "id": "wave_05",
+      "at": 180,
+      "groups": [
+        { "enemy": "samurai_armor", "count": 3, "interval": 2.5, "path": "main" },
+        { "enemy": "samurai_normal", "count": 8, "interval": 1.0, "path": "main", "delay": 4 },
+        { "enemy": "samurai_vanguard", "count": 3, "interval": 1.5, "path": "main", "delay": 10 }
+      ],
+      "reward": { "gold": 60 }
+    }
+  ]
+}

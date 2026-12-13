@@ -1,0 +1,34 @@
+# 统一换行，避免 Windows/Linux 协作时的整文件 diff
+* text=auto eol=lf
+
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+*.ps1   text eol=crlf
+
+# 二进制：不要做任何文本转换与 diff
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.tga   binary
+*.psd   binary
+*.xlsx  binary
+*.docx  binary
+*.pdf   binary
+*.zip   binary
+*.wav   binary
+*.mp3   binary
+*.ogg  binary
+
+# Unity 序列化资源保持原样
+*.meta          text eol=lf
+*.asset         text eol=lf
+*.prefab        text eol=lf
+*.unity         text eol=lf
+*.mat           text eol=lf
+
+# GitHub 语言统计：不把美术目录算成代码
+Assets/Art/**           linguist-documentation
+Assets/Art_Cartoon/**   linguist-documentation
+素材方案/**             linguist-documentation

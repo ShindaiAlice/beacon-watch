@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "enemies": [
+    {
+      "id": "samurai_normal",
+      "name": { "zh": "倭寇", "en": "Raider" },
+      "description": "基准单位。",
+      "hp": 50,
+      "speed": 1.0,
+      "armor": 0,
+      "bounty": 12,
+      "leak": 1,
+      "traits": []
+    },
+    {
+      "id": "samurai_armor",
+      "name": { "zh": "重甲倭寇", "en": "Armored Raider" },
+      "description": "护甲高、移动慢，箭塔几乎打不动，要用火器或投石。",
+      "hp": 120,
+      "speed": 0.8,
+      "armor": 6,
+      "bounty": 22,
+      "leak": 2,
+      "traits": []
+    },
+    {
+      "id": "samurai_vanguard",
+      "name": { "zh": "先锋", "en": "Vanguard" },
+      "description": "跑得快、血薄，容易漏。",
+      "hp": 35,
+      "speed": 1.8,
+      "armor": 0,
+      "bounty": 10,
+      "leak": 1,
+      "traits": ["fast"]
+    },
+    {
+      "id": "samurai_stealth",
+      "name": { "zh": "隐蔽斥候", "en": "Stealth Scout" },
+      "description": "需要被持续看见 0.8 秒才能被锁定，掠得快就会漏。",
+      "hp": 65,
+      "speed": 1.2,
+      "armor": 1,
+      "bounty": 18,
+      "leak": 1,
+      "traits": ["stealth"]
+    }
+  ]
+}

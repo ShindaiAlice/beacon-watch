@@ -1,0 +1,72 @@
+# ---------------------------------------------------------------------------
+# Beacon Watch / 烽火守望
+# ---------------------------------------------------------------------------
+
+# ---------- Unity ----------
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]in/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+[Mm]ono[Cc]rash*
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+.vs/
+.idea/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# ---------- OS ----------
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---------- 本仓库不公开的个人材料 ----------
+# 教学课件与讲义不属于本项目，留在本地即可
+_course/
+第一章_热力学第一定律_学习讲义.pdf
+第一章_*.pptx
+build_ch1_deck*.py
+物理化学_*.md
+_assets_research/video.docx
+
+# ---------- 第三方素材原始压缩包 ----------
+# 下载地址、字节数与 SHA256 记录在 CREDITS.md，需要时按记录重新下载可复现
+素材方案/_source/
+*.zip
+*.7z
+*.rar
+
+# ---------- 临时 ----------
+~$*
+acl-recovery/
+*.log

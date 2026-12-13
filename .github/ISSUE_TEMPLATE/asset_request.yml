@@ -1,0 +1,67 @@
+name: 素材需求
+description: 缺某张美术资源，或想替换现有的
+title: "[asset] "
+labels: ["art"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        素材规范见 [`docs/assets-pipeline.md`](../blob/main/docs/assets-pipeline.md)。
+        硬要求：64×64、PNG-32、文件名小写且符合 `tile_*` / `obj_*` / `unit_*` / `mm_*`。
+
+  - type: input
+    id: name
+    attributes:
+      label: 需要的文件名
+      placeholder: obj_gate_main.png
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 类别
+      options:
+        - 地块（tile_）
+        - 物件（obj_）
+        - 单位 / 塔（unit_）
+        - 小地图（mm_）
+        - 界面（ui_）
+    validations:
+      required: true
+
+  - type: textarea
+    id: usage
+    attributes:
+      label: 用在哪里
+      placeholder: 例如：永昌堡东门「环海楼」带瓮城，放在路径终点当城门
+    validations:
+      required: true
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: 参考图 / 现有占位
+      description: 有参考图最好；没有就写「当前用 obj_wall_h.png 顶着」
+    validations:
+      required: false
+
+  - type: input
+    id: grid
+    attributes:
+      label: 占格
+      description: 1×1 还是 4×3 这类多格
+      placeholder: 2×2
+    validations:
+      required: true
+
+  - type: dropdown
+    id: license
+    attributes:
+      label: 你的产出以什么许可释出
+      options:
+        - CC BY-SA 4.0（与本仓库一致，默认）
+        - CC0（公共领域，欢迎）
+        - 其他（请在下面说明）
+    validations:
+      required: true

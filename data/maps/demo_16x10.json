@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "demo_16x10",
+  "name": { "zh": "永昌堡·东门试守", "en": "Yongchang East Gate (Demo)" },
+  "width": 16,
+  "height": 10,
+  "startGold": 200,
+  "startLife": 20,
+  "tiles": [
+    "GGGGGGGGGGGGGGGG",
+    "GGGGFFGGGGGGGGGG",
+    "GGGLGGGGGMMMGGGG",
+    "GGGGGGGGGMMMMGGG",
+    "SPPPPPPGGGGGGGGG",
+    "GGGGGGPGGGGGGGGG",
+    "GGGGGGPGGGGGGGGG",
+    "GGGGGGPGGGGGGGGG",
+    "GGGGGGPPPPPPPPPE",
+    "GGGGWWGGGGGGGGGG"
+  ],
+  "paths": {
+    "main": [[0, 4], [6, 4], [6, 8], [15, 8]]
+  },
+  "gate": [15, 8],
+  "notes": "示例关卡：单入口、两折、19 格路程。用于跑通全部系统，不是最终关卡。"
+}

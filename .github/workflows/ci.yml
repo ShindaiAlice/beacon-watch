@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  content:
+    name: 内容校验（JSON + 素材命名）
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 校验 data/ 与素材命名
+        run: python tools/check_content.py --verbose
+
+  core:
+    name: 内核构建 + 测试
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '9.0.x'
+      - name: 构建
+        run: dotnet build src/BeaconWatch.Core/BeaconWatch.Core.csproj -c Release --nologo
+      - name: 测试
+        run: dotnet run --project src/tests -c Release --nologo
+      - name: 跑一局（headless 演示）
+        run: dotnet run --project src/tests -c Release --nologo -- --demo
