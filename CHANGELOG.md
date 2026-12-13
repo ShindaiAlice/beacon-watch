@@ -34,5 +34,5 @@
 - **音频未入库**：音效与 BGM 只在 `素材方案/*.xlsx` 里做了来源规划
 - **城门、旗帜、塔的 Lv2/开火帧仍缺**：当前用占位
 
-[Unreleased]: https://github.com/502jsui/beacon-watch/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/502jsui/beacon-watch/releases/tag/v0.1.0
+[Unreleased]: https://github.com/ShindaiAlice/beacon-watch/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/ShindaiAlice/beacon-watch/releases/tag/v0.1.0

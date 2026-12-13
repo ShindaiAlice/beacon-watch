@@ -123,7 +123,7 @@ public class ArrowTower : MonoBehaviour {
 ### 路径 2：我只想用美术（1 分钟）
 
 ```bash
-git clone https://github.com/502jsui/beacon-watch.git
+git clone https://github.com/ShindaiAlice/beacon-watch.git
 # 把 Assets/Art/Tiles/ 整个目录拷进你的 Unity 工程
 # 选中 terrain 文件夹 → Inspector 一次性设置：
 #   Texture Type = Sprite (2D and UI) | Pixels Per Unit = 64
