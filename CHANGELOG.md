@@ -17,6 +17,7 @@
 - **素材管线**：`docs/assets-pipeline.md` + `素材方案/tools/*.py`（瓦片生成、调色、来源表）
 - **数据契约**：`data/towers.json`（3 塔 × 3 级）、`data/enemies.json`（4 类）、`data/maps/demo_16x10.json`、`data/waves/demo_yongchang.json`（5 波）
 - **内容校验**：`tools/check_content.py`，568 项检查，零第三方依赖
+- **素材登记校验**：`tools/check_credits.py`，281 项检查；`--write` 生成 `docs/assets-index.md`（55 条溯源表）
 - **逻辑内核**：`src/BeaconWatch.Core/` —— 不依赖 UnityEngine 的塔防模拟
   - 固定步长 1/60，确定性回放
   - 建造 / 升级（有升级时长）/ 回收（返还 60%、保留等级）

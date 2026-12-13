@@ -35,7 +35,7 @@ git commit -am "balance: 箭塔 Lv2 伤害 17 → 15"
 2. **改核心逻辑必须带测试。** 见 `tests/`。
 
 ```bash
-dotnet run --project tests            # 全部测试
+dotnet run --project src/tests        # 全部测试（14 个用例）
 ```
 
 ---
@@ -73,7 +73,8 @@ type ∈ feat | fix | balance | art | docs | test | chore | refactor
 ## PR 检查清单
 
 - [ ] `python tools/check_content.py` 通过
-- [ ] `dotnet run --project tests` 通过（改了 Core 时）
+- [ ] `python tools/check_credits.py` 通过（改了素材时）
+- [ ] `dotnet run --project src/tests` 通过（改了 Core 时）
 - [ ] 新增素材已登记进 `Assets/Art/Tiles/_mapping.csv` 与 `CREDITS.md`
 - [ ] 新增素材的许可允许再分发
 - [ ] 没有把 `素材方案/_source/`（第三方原始压缩包）提交进来

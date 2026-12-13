@@ -21,6 +21,8 @@ jobs:
           python-version: '3.12'
       - name: 校验 data/ 与素材命名
         run: python tools/check_content.py --verbose
+      - name: 校验素材登记与署名表
+        run: python tools/check_credits.py
 
   core:
     name: 内核构建 + 测试

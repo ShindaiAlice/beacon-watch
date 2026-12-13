@@ -102,9 +102,11 @@ public class ArrowTower : MonoBehaviour {
 │   ├── design/               # 设计规格（概念草案 / 系统设计）
 │   ├── architecture.md       # 数据驱动架构与分层
 │   ├── assets-pipeline.md    # 64px 规范、调色、Unity 导入设置
+│   ├── assets-index.md       # 素材索引（自动生成）
 │   └── roadmap.md            # 90 天路线图
 ├── tools/
 │   ├── check_content.py      # 校验 data/ 与素材命名（CI 用）
+│   ├── check_credits.py      # 校验素材登记与署名表；--write 刷新素材索引
 │   └── README.md
 ├── 素材方案/                  # 素材检索过程、来源表、验收图（含 xlsx）
 ├── CREDITS.md                # 素材署名
@@ -241,6 +243,7 @@ python 素材方案/tools/build_assets.py
 
 ```bash
 python tools/check_content.py              # 内容校验（568 项）
+python tools/check_credits.py              # 素材登记与署名表一致性（281 项）
 dotnet run --project src/tests             # 14 个用例，约 0.3 秒
 dotnet run --project src/tests -- --demo   # 跑完整一局，打印战报
 ```
