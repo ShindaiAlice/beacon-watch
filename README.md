@@ -2,6 +2,7 @@
 
 > 数据驱动的 2D 守城塔防框架，附一套明代永昌堡抗倭题材的 64px 素材基线与完整设计规格。
 
+[![CI](https://github.com/ShindaiAlice/beacon-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/ShindaiAlice/beacon-watch/actions/workflows/ci.yml)
 [![tests](https://img.shields.io/badge/tests-14%2F14%20passing-brightgreen.svg)](src/tests/Tests.cs)
 [![content check](https://img.shields.io/badge/content%20check-568%20passing-brightgreen.svg)](tools/check_content.py)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
@@ -248,14 +249,7 @@ dotnet run --project src/tests             # 14 个用例，约 0.3 秒
 dotnet run --project src/tests -- --demo   # 跑完整一局，打印战报
 ```
 
-Actions 配置在 [`ci/github-actions.yml`](ci/github-actions.yml)（内容校验 + 内核构建 + 测试 + headless 战报）。
-推送 `.github/workflows/` 需要 token 带 `workflow` scope，因此先放在 `ci/`，启用只需一步：
-
-```bash
-gh auth refresh -h github.com -s workflow
-mkdir -p .github/workflows && git mv ci/github-actions.yml .github/workflows/ci.yml
-git commit -m "ci: enable GitHub Actions" && git push
-```
+CI 在 [`.github/workflows/ci.yml`](.github/workflows/ci.yml)：内容校验（含素材登记）+ 内核构建 + 14 个测试 + headless 战报，每次 push / PR 都会跑。
 
 ---
 

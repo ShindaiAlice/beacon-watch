@@ -25,7 +25,7 @@
   - 迷雾（塔视野去雾，卖塔即恢复）、隐蔽单位显形延迟
   - 事件流（14 种 `SimulationEvent`）
 - **测试**：`src/tests/`，14 个用例，零外部依赖（`dotnet run` 直接跑）
-- **CI**：内容校验 + 内核构建 + 测试 + headless 演示（GitHub Actions）
+- **CI**：内容校验 + 素材登记校验 + 内核构建 + 测试 + headless 战报（GitHub Actions，`.github/workflows/ci.yml`）
 
 ### 已知限制
 
