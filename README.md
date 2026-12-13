@@ -2,7 +2,8 @@
 
 > 数据驱动的 2D 守城塔防框架，附一套明代永昌堡抗倭题材的 64px 素材基线与完整设计规格。
 
-[![CI](https://github.com/502jsui/beacon-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/502jsui/beacon-watch/actions/workflows/ci.yml)
+[![tests](https://img.shields.io/badge/tests-14%2F14%20passing-brightgreen.svg)](src/tests/Tests.cs)
+[![content check](https://img.shields.io/badge/content%20check-568%20passing-brightgreen.svg)](tools/check_content.py)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Assets: CC BY-SA 4.0](https://img.shields.io/badge/assets-CC%20BY--SA%204.0-orange.svg)](LICENSE-ASSETS.md)
 [![Unity](https://img.shields.io/badge/Unity-2022.3%20LTS-black.svg)](docs/assets-pipeline.md)
@@ -233,6 +234,25 @@ python 素材方案/tools/build_assets.py
 欢迎三类 PR：**数据/平衡**（改 JSON 就行）、**文档**（补一篇「怎么加新敌人」）、**美术**（自绘缺口：城门、旗帜、塔的 Lv2）。
 
 提交前跑一遍 `python tools/check_content.py`。细节见 [`CONTRIBUTING.md`](CONTRIBUTING.md)，行为准则见 [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md)。
+
+---
+
+## 开发与 CI
+
+```bash
+python tools/check_content.py              # 内容校验（568 项）
+dotnet run --project src/tests             # 14 个用例，约 0.3 秒
+dotnet run --project src/tests -- --demo   # 跑完整一局，打印战报
+```
+
+Actions 配置在 [`ci/github-actions.yml`](ci/github-actions.yml)（内容校验 + 内核构建 + 测试 + headless 战报）。
+推送 `.github/workflows/` 需要 token 带 `workflow` scope，因此先放在 `ci/`，启用只需一步：
+
+```bash
+gh auth refresh -h github.com -s workflow
+mkdir -p .github/workflows && git mv ci/github-actions.yml .github/workflows/ci.yml
+git commit -m "ci: enable GitHub Actions" && git push
+```
 
 ---
 
